@@ -1,0 +1,300 @@
+========================================================
+  Compilateur ProLang - USTHB Faculte Informatique
+  2025-2026
+========================================================
+
+[Compilation] Debut du programme : M1_iv_2526
+[Compilation] Fin du programme : 0 erreur(s) semantique(s), 13 avertissement(s).
+
+========================================================
+  BILAN DE COMPILATION
+  Erreurs semantiques : 0
+  Avertissements      : 13
+  => Compilation reussie sans erreur.
+========================================================
+
+
+/****************** Table des Symboles ******************/
+Adr   | NomEntite            | CodeEntite | TypeEntite | Valeur     | Taille | Ligne
+------+----------------------+------------+------------+------------+--------+------
+105   | T10                  | tmp        | -          | -          | 0      | 0
+106   | T11                  | tmp        | -          | -          | 0      | 0
+107   | T12                  | tmp        | -          | -          | 0      | 0
+108   | T13                  | tmp        | -          | -          | 0      | 0
+109   | T14                  | tmp        | -          | -          | 0      | 0
+110   | T15                  | tmp        | -          | -          | 0      | 0
+111   | T16                  | tmp        | -          | -          | 0      | 0
+112   | T17                  | tmp        | -          | -          | 0      | 0
+113   | T18                  | tmp        | -          | -          | 0      | 0
+114   | T19                  | tmp        | -          | -          | 0      | 0
+115   | T20                  | tmp        | -          | -          | 0      | 0
+116   | T21                  | tmp        | -          | -          | 0      | 0
+117   | T22                  | tmp        | -          | -          | 0      | 0
+118   | T23                  | tmp        | -          | -          | 0      | 0
+119   | T24                  | tmp        | -          | -          | 0      | 0
+120   | T25                  | tmp        | -          | -          | 0      | 0
+121   | T26                  | tmp        | -          | -          | 0      | 0
+122   | T27                  | tmp        | -          | -          | 0      | 0
+123   | T28                  | tmp        | -          | -          | 0      | 0
+124   | T29                  | tmp        | -          | -          | 0      | 0
+93    | Pi                   | cst        | float      | 3.141590   | 0      | 17
+125   | T30                  | tmp        | -          | -          | 0      | 0
+126   | T31                  | tmp        | -          | -          | 0      | 0
+127   | T32                  | tmp        | -          | -          | 0      | 0
+128   | T33                  | tmp        | -          | -          | 0      | 0
+129   | T34                  | tmp        | -          | -          | 0      | 0
+130   | T35                  | tmp        | -          | -          | 0      | 0
+131   | T36                  | tmp        | -          | -          | 0      | 0
+132   | T37                  | tmp        | -          | -          | 0      | 0
+133   | T38                  | tmp        | -          | -          | 0      | 0
+134   | T39                  | tmp        | -          | -          | 0      | 0
+0     | M1_iv_2526           | prog       | prog       | -          | 0      | 1
+135   | T40                  | tmp        | -          | -          | 0      | 0
+136   | T41                  | tmp        | -          | -          | 0      | 0
+137   | T42                  | tmp        | -          | -          | 0      | 0
+138   | T43                  | tmp        | -          | -          | 0      | 0
+7     | a                    | idf        | float      | 2.500000   | 0      | 9
+139   | T44                  | tmp        | -          | -          | 0      | 0
+8     | b                    | idf        | float      | T1         | 0      | 9
+140   | T45                  | tmp        | -          | -          | 0      | 0
+141   | T46                  | tmp        | -          | -          | 0      | 0
+142   | T47                  | tmp        | -          | -          | 0      | 0
+143   | T48                  | tmp        | -          | -          | 0      | 0
+144   | T49                  | tmp        | -          | -          | 0      | 0
+4     | i                    | idf        | integer    | -          | 0      | 8
+5     | j                    | idf        | integer    | -          | 0      | 8
+6     | k                    | idf        | integer    | -          | 0      | 8
+94    | Max                  | cst        | integer    | 100        | 0      | 18
+63    | Tabfloat             | tab        | float      | -          | 30     | 15
+95    | T0                   | tmp        | -          | -          | 0      | 0
+1     | x                    | idf        | integer    | ?          | 0      | 7
+96    | T1                   | tmp        | -          | -          | 0      | 0
+2     | y                    | idf        | integer    | T35        | 0      | 7
+97    | T2                   | tmp        | -          | -          | 0      | 0
+3     | z                    | idf        | integer    | 2          | 0      | 7
+98    | T3                   | tmp        | -          | -          | 0      | 0
+99    | T4                   | tmp        | -          | -          | 0      | 0
+145   | T50                  | tmp        | -          | -          | 0      | 0
+100   | T5                   | tmp        | -          | -          | 0      | 0
+146   | T51                  | tmp        | -          | -          | 0      | 0
+101   | T6                   | tmp        | -          | -          | 0      | 0
+102   | T7                   | tmp        | -          | -          | 0      | 0
+103   | T8                   | tmp        | -          | -          | 0      | 0
+104   | T9                   | tmp        | -          | -          | 0      | 0
+12    | Tabint               | tab        | integer    | -          | 50     | 14
+9     | somme                | idf        | integer    | 0          | 0      | 11
+10    | moyenne              | idf        | float      | T51        | 0      | 12
+/*********************************************************/
+
+=== Code intermediaire BRUT ===
+
+/******************** Les Quadruplets ********************/
+Num   | Operateur    | Operande1        | Operande2        | Resultat      
+------+--------------+------------------+------------------+----------------
+0     | =            | 0                | vide             | somme         
+1     | =            | 0.000000         | vide             | moyenne       
+2     | =            | 3.141590         | vide             | Pi            
+3     | =            | 100              | vide             | Max           
+4     | =            | 10               | vide             | x             
+5     | =            | 5                | vide             | y             
+6     | =            | 2                | vide             | z             
+7     | =            | 2.500000         | vide             | a             
+8     | +            | a                | Pi               | T0            
+9     | *            | T0               | 2.000000         | T1            
+10    | =            | T1               | vide             | b             
+11    | *            | y                | z                | T2            
+12    | +            | x                | T2               | T3            
+13    | TAB=         | T3               | 0                | Tabint        
+14    | +            | b                | 3.500000         | T4            
+15    | /            | T4               | 2.000000         | T5            
+16    | TAB=         | T5               | 1                | Tabfloat      
+17    | >            | x                | y                | T6            
+18    | +            | x                | y                | T7            
+19    | <            | z                | T7               | T8            
+20    | AND          | T6               | T8               | T9            
+21    | ==           | y                | 0                | T10           
+22    | NOT          | T10              | vide             | T11           
+23    | OR           | T9               | T11              | T12           
+24    | BZ           | 50               | T12              | vide          
+25    | +            | x                | y                | T13           
+26    | +            | T13              | z                | T14           
+27    | =            | T14              | vide             | somme         
+28    | =            | 0                | vide             | i             
+29    | <=           | i                | 10               | T15           
+30    | BZ           | 49               | T15              | vide          
+31    | =TAB         | Tabint           | i                | T16           
+32    | +            | T16              | i                | T17           
+33    | TAB=         | T17              | i                | Tabint        
+34    | <            | i                | 5                | T18           
+35    | =TAB         | Tabint           | i                | T19           
+36    | >            | T19              | 10               | T20           
+37    | AND          | T18              | T20              | T21           
+38    | BZ           | 43               | T21              | vide          
+39    | =TAB         | Tabint           | i                | T22           
+40    | *            | T22              | 1.500000         | T23           
+41    | TAB=         | T23              | i                | Tabfloat      
+42    | BR           | 46               | vide             | vide          
+43    | =TAB         | Tabint           | i                | T24           
+44    | /            | T24              | 2.000000         | T25           
+45    | TAB=         | T25              | i                | Tabfloat      
+46    | +            | i                | 1                | T26           
+47    | =            | T26              | vide             | i             
+48    | BR           | 29               | vide             | vide          
+49    | BR           | 51               | vide             | vide          
+50    | =            | 0                | vide             | somme         
+51    | <=           | x                | Max              | T27           
+52    | !=           | y                | 0                | T28           
+53    | <            | z                | 10               | T29           
+54    | OR           | T28              | T29              | T30           
+55    | AND          | T27              | T30              | T31           
+56    | BZ           |                  | T31              | vide          
+57    | +            | x                | 1                | T32           
+58    | =            | T32              | vide             | x             
+59    | ==           | x                | y                | T33           
+60    | NOT          | T33              | vide             | T34           
+61    | BZ           | 73               | T34              | vide          
+62    | +            | y                | 1                | T35           
+63    | =            | T35              | vide             | y             
+64    | +            | x                | 1                | T36           
+65    | =TAB         | Tabint           | 0                | T37           
+66    | =TAB         | Tabint           | 1                | T38           
+67    | +            | T37              | T38              | T39           
+68    | -            | x                | y                | T40           
+69    | *            | T39              | T40              | T41           
+70    | TAB=         | T41              | T36              | Tabint        
+71    | BR           | 59               | vide             | vide          
+72    | BR           | 59               | vide             | vide          
+73    | =            | 1                | vide             | j             
+74    | <=           | j                | 20               | T42           
+75    | BZ           | 88               | T42              | vide          
+76    | -            | j                | 1                | T43           
+77    | =TAB         | Tabfloat         | T43              | T44           
+78    | =TAB         | Tabfloat         | j                | T45           
+79    | +            | T44              | T45              | T46           
+80    | /            | T46              | 2.000000         | T47           
+81    | TAB=         | T47              | j                | Tabfloat      
+82    | =TAB         | Tabfloat         | j                | T48           
+83    | +            | moyenne          | T48              | T49           
+84    | =            | T49              | vide             | moyenne       
+85    | +            | j                | 1                | T50           
+86    | =            | T50              | vide             | j             
+87    | BR           | 74               | vide             | vide          
+88    | /            | moyenne          | 20.000000        | T51           
+89    | =            | T51              | vide             | moyenne       
+90    | IN           | vide             | vide             | x             
+91    | OUT          | "Valeur finale de x: " | vide             | vide          
+92    | OUT          | x                | vide             | vide          
+93    | OUT          | "Somme: "        | vide             | vide          
+94    | OUT          | somme            | vide             | vide          
+95    | OUT          | "Moyenne: "      | vide             | vide          
+96    | OUT          | moyenne          | vide             | vide          
+97    | HALT         | vide             | vide             | vide          
+/*********************************************************/
+
+[Optimisation] 98 → 97 quadruplet(s).
+
+=== Code intermediaire OPTIMISE ===
+
+/******************** Les Quadruplets ********************/
+Num   | Operateur    | Operande1        | Operande2        | Resultat      
+------+--------------+------------------+------------------+----------------
+0     | =            | 0                | vide             | somme         
+1     | =            | 0.000000         | vide             | moyenne       
+2     | =            | 3.141590         | vide             | Pi            
+3     | =            | 100              | vide             | Max           
+4     | =            | 10               | vide             | x             
+5     | =            | 5                | vide             | y             
+6     | =            | 2                | vide             | z             
+7     | =            | 2.500000         | vide             | a             
+8     | +            | a                | Pi               | T0            
+9     | +            | T0               | T0               | T1            
+10    | =            | T1               | vide             | b             
+11    | *            | y                | z                | T2            
+12    | +            | x                | T2               | T3            
+13    | TAB=         | T3               | 0                | Tabint        
+14    | +            | b                | 3.500000         | T4            
+15    | /            | T4               | 2.000000         | T5            
+16    | TAB=         | T5               | 1                | Tabfloat      
+17    | >            | x                | y                | T6            
+18    | +            | x                | y                | T7            
+19    | <            | z                | T7               | T8            
+20    | AND          | T6               | T8               | T9            
+21    | ==           | y                | 0                | T10           
+22    | NOT          | T10              | vide             | T11           
+23    | OR           | T9               | T11              | T12           
+24    | BZ           | 49               | T12              | vide          
+25    | +            | T7               | z                | T14           
+26    | =            | T14              | vide             | somme         
+27    | =            | 0                | vide             | i             
+28    | <=           | i                | 10               | T15           
+29    | BZ           | 48               | T15              | vide          
+30    | =TAB         | Tabint           | i                | T16           
+31    | +            | T16              | i                | T17           
+32    | TAB=         | T17              | i                | Tabint        
+33    | <            | i                | 5                | T18           
+34    | =TAB         | Tabint           | i                | T19           
+35    | >            | T19              | 10               | T20           
+36    | AND          | T18              | T20              | T21           
+37    | BZ           | 42               | T21              | vide          
+38    | =TAB         | Tabint           | i                | T22           
+39    | *            | T22              | 1.500000         | T23           
+40    | TAB=         | T23              | i                | Tabfloat      
+41    | BR           | 45               | vide             | vide          
+42    | =TAB         | Tabint           | i                | T24           
+43    | /            | T24              | 2.000000         | T25           
+44    | TAB=         | T25              | i                | Tabfloat      
+45    | +            | i                | 1                | T26           
+46    | =            | T26              | vide             | i             
+47    | BR           | 28               | vide             | vide          
+48    | BR           | 50               | vide             | vide          
+49    | =            | 0                | vide             | somme         
+50    | <=           | x                | Max              | T27           
+51    | !=           | y                | 0                | T28           
+52    | <            | z                | 10               | T29           
+53    | OR           | T28              | T29              | T30           
+54    | AND          | T27              | T30              | T31           
+55    | BZ           | 0                | T31              | vide          
+56    | +            | x                | 1                | T32           
+57    | =            | T32              | vide             | x             
+58    | ==           | x                | y                | T33           
+59    | NOT          | T33              | vide             | T34           
+60    | BZ           | 72               | T34              | vide          
+61    | +            | y                | 1                | T35           
+62    | =            | T35              | vide             | y             
+63    | +            | x                | 1                | T36           
+64    | =TAB         | Tabint           | 0                | T37           
+65    | =TAB         | Tabint           | 1                | T38           
+66    | +            | T37              | T38              | T39           
+67    | -            | x                | y                | T40           
+68    | *            | T39              | T40              | T41           
+69    | TAB=         | T41              | T36              | Tabint        
+70    | BR           | 58               | vide             | vide          
+71    | BR           | 58               | vide             | vide          
+72    | =            | 1                | vide             | j             
+73    | <=           | j                | 20               | T42           
+74    | BZ           | 87               | T42              | vide          
+75    | -            | j                | 1                | T43           
+76    | =TAB         | Tabfloat         | T43              | T44           
+77    | =TAB         | Tabfloat         | j                | T45           
+78    | +            | T44              | T45              | T46           
+79    | /            | T46              | 2.000000         | T47           
+80    | TAB=         | T47              | j                | Tabfloat      
+81    | =TAB         | Tabfloat         | j                | T48           
+82    | +            | moyenne          | T48              | T49           
+83    | =            | T49              | vide             | moyenne       
+84    | +            | j                | 1                | T50           
+85    | =            | T50              | vide             | j             
+86    | BR           | 73               | vide             | vide          
+87    | /            | moyenne          | 20.000000        | T51           
+88    | =            | T51              | vide             | moyenne       
+89    | IN           | vide             | vide             | x             
+90    | OUT          | "Valeur finale de x: " | vide             | vide          
+91    | OUT          | x                | vide             | vide          
+92    | OUT          | "Somme: "        | vide             | vide          
+93    | OUT          | somme            | vide             | vide          
+94    | OUT          | "Moyenne: "      | vide             | vide          
+95    | OUT          | moyenne          | vide             | vide          
+96    | HALT         | vide             | vide             | vide          
+/*********************************************************/
+
+[Assembleur] Code 8086 genere dans : output.asm

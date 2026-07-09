@@ -1,0 +1,41 @@
+%% Programme ProLang avec erreurs sémantiques - Test
+%% Faculté Informatique USTHB 2025-2026
+
+BeginProject test_erreurs;
+
+Setup :
+    define x : integer;
+    define y : float;
+    define z : integer;   %% z déclaré
+    const Pi : float = 3.14159;
+
+    //* Déclaration de tableau *//
+    define notes : [integer ; 5];
+
+Run :
+{
+    %% Erreur 1 : variable non déclarée
+    a <- 10;
+
+    %% Correct
+    x <- 5;
+
+    %% Erreur 2 : division par zéro (constante)
+    z <- x / 0;
+
+    %% Erreur 3 : modification d'une constante
+    Pi <- 3.0;
+
+    %% Correct : utilisation normale
+    y <- 2.5;
+
+    %% Erreur 4 : index hors limites (tableau de taille 5, index 10)
+    notes[10] <- 99;
+
+    %% Correct : index valide
+    notes[2] <- 42;
+
+    out("Résultat x : ", x);
+    out("Résultat z : ", z);
+}
+EndProject ;

@@ -1,0 +1,55 @@
+%% Programme ProLang valide - Exemple complet
+%% Faculté Informatique USTHB 2025-2026
+
+BeginProject Isil_program;
+
+Setup :
+    %% Déclaration des variables
+    define x | y | z : integer;
+    define moyenne : float;
+    define compteur : integer = 0;
+
+    %% Déclaration de constantes
+    const Pi : float = 3.14159;
+    const Max : integer = 100;
+
+    %% Déclaration d'un tableau
+    define notes : [integer ; 10];
+
+Run :
+{
+    %% Affectations simples
+    x <- 10;
+    y <- 20;
+    z <- x + y;
+
+    %% Condition if-else
+    if (z > 25) then:
+    {
+        compteur <- compteur + 1;
+        out("z est grand : ", z);
+    } else {
+        out("z est petit : ", z);
+    } endIf;
+
+    %% Boucle while
+    loop while (compteur < 5)
+    {
+        compteur <- compteur + 1;
+        out("Iteration : ", compteur);
+    } endloop;
+
+    %% Boucle for
+    for compteur in 1 to 10 {
+        notes[compteur] <- compteur * 2;
+    } endfor;
+
+    %% Lecture et écriture
+    in(x);
+    out("Vous avez saisi : ", x);
+
+    %% Expression complexe
+    moyenne <- (x + y + z) / 3;
+    out("Moyenne : ", moyenne);
+}
+EndProject ;

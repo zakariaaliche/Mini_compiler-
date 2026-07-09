@@ -1,0 +1,48 @@
+%% ============================================================
+%% Toutes les erreurs semantiques - batterie de tests
+%% USTHB Faculte Informatique 2025-2026
+%% Attendu : plusieurs ERREUR SEMANTIQUE, pas de output.asm
+%% ============================================================
+
+BeginProject test_toutes_erreurs;
+
+Setup :
+    define x : integer;
+    define y : float;
+    define z : integer;
+    const Pi : float = 3.14159;
+    define notes : [integer ; 5];
+
+Run :
+{
+    %% 1. Variable non declaree
+    a <- 10;
+
+    %% 2. Division par zero (constante)
+    z <- x / 0;
+
+    %% 3. Modification d'une constante
+    Pi <- 3.0;
+
+    %% 4. Index tableau hors limites
+    notes[10] <- 99;
+
+    %% 5. Lecture dans une constante
+    in(Pi);
+
+    %% 6. Affectation tableau sur non-tableau
+    x[0] <- 1;
+
+    %% 7. Utilisation tableau sans indice
+    out(notes);
+
+    %% 8. Double declaration (decommenter pour tester)
+    %% define x : integer;
+
+    %% 9. Incompatibilite de types (si detectee)
+    x <- y;
+
+    %% 10. Taille tableau invalide (dans Setup - voir decl negative)
+    out("Ne doit pas compiler", x);
+}
+EndProject ;

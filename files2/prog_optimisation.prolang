@@ -1,0 +1,35 @@
+%% ============================================================
+%% Test optimisation : constant folding, CSE, invariants de boucle
+%% USTHB 2025-2026
+%% Comparer quadruplets BRUT vs OPTIMISE a la compilation
+%% ============================================================
+
+BeginProject test_optim;
+
+Setup :
+    define i : integer;
+    define a : integer = 10;
+    define b : integer = 20;
+    define c : integer = 0;
+    define Tab : [integer ; 10];
+
+Run :
+{
+  %% Invariant de boucle : a+b ne change pas dans la boucle
+  for i in 1 to 5
+  {
+    c <- a + b;
+    Tab[i] <- c + i;
+  } endfor;
+
+  %% Constant folding : 2*3+4 -> 10
+  c <- 2 * 3 + 4;
+
+  %% Sous-expression commune (apres affectations ci-dessus)
+  a <- a + b;
+  b <- a + b;
+
+  out("c = ", c);
+  out("Fin optimisation");
+}
+EndProject ;

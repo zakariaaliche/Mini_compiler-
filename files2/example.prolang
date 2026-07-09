@@ -1,0 +1,59 @@
+%% ============================================================
+%% Programme exemple ProLang – test tous les cas
+%% USTHB Master 1 – Compilation 2025/2026
+%% ============================================================
+
+BeginProject test_prog;
+
+Setup :
+    %% Variables simples
+    define x : integer;
+    define y : integer = 10;
+    define moyenne : float = 0.0;
+    define a | b | c : integer;
+
+    %% Tableau
+    define Tab : [integer ;20] ;
+
+    %% Constantes
+    const Pi : float = 3.14159;
+    const MAX : integer = 100;
+
+Run :
+{
+    //* Partie instructions *//
+
+    %% Affectation simple
+    x <- 5;
+    a <- x + y;
+    b <- a * 2;
+
+    %% Affectation tableau
+    Tab[0] <- 42;
+
+    %% Condition if-else
+    if (a > b) then:
+    {
+        c <- a - b;
+    } else {
+        c <- b - a;
+    } endIf;
+
+    %% Boucle while
+    loop while (x < MAX)
+    {
+        x <- x + 1;
+    } endloop;
+
+    %% Boucle for
+    for i in 1 to 10 {
+        b <- b + i;
+    } endfor;
+
+    %% Entrée / Sortie
+    in(a) ;
+    out("Valeur de a: ", a) ;
+    out("Pi = ", Pi) ;
+}
+
+EndProject ;

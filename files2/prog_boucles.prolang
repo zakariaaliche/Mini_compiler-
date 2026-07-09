@@ -1,0 +1,59 @@
+%% Programme ProLang - Test boucles imbriquées et conditions complexes
+%% Faculté Informatique USTHB 2025-2026
+
+BeginProject boucles_cond;
+
+Setup :
+    define i | j | k : integer;
+    define somme : integer;
+    define tab : [integer ; 10];
+    const N : integer = 5;
+
+Run :
+{
+    somme <- 0;
+
+    //* Boucle for avec tableau *//
+    for i in 1 to 5 {
+        tab[i] <- i * i;
+        somme <- somme + tab[i];
+    } endfor;
+
+    out("Somme des carrés 1..5 = ", somme);
+
+    //* Boucle while avec condition complexe *//
+    i <- 1;
+    j <- 10;
+
+    loop while ((i < j) AND (somme > 0))
+    {
+        i <- i + 1;
+        j <- j - 1;
+        somme <- somme - 1;
+    } endloop;
+
+    out("i = ", i);
+    out("j = ", j);
+
+    //* Conditions imbriquées *//
+    if (i == j) then:
+    {
+        out("i et j sont egaux", i);
+    } else {
+        if (i > j) then:
+        {
+            out("i est plus grand", i);
+        } else {
+            out("j est plus grand", j);
+        } endIf;
+    } endIf;
+
+    //* Boucles imbriquées *//
+    for i in 1 to 3 {
+        for j in 1 to 3 {
+            k <- i * j;
+            out("i*j = ", k);
+        } endfor;
+    } endfor;
+}
+EndProject ;

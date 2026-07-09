@@ -1,0 +1,44 @@
+%% ==========================================================
+%% Programme de DEMONSTRATION des optimisations - ProLang
+%% USTHB Faculte Informatique 2025-2026
+%% Chaque section cible une passe d'optimisation precise.
+%% Comparez la table BRUT et la table OPTIMISE apres execution.
+%% ==========================================================
+BeginProject Demo_optimisation;
+Setup :
+    define a | b | c | d | e : integer;
+    define resultat : integer;
+Run :
+{
+    %% --- PLIAGE DE CONSTANTES (constant folding) ---
+    %% 8 + 7 et 4 * 5 : les deux operandes sont des litteraux,
+    %% donc le resultat (15 et 20) est calcule a la compilation.
+    a <- 8 + 7;
+    b <- 4 * 5;
+
+    %% --- PROPAGATION + PLIAGE EN CHAINE ---
+    %% c <- 2 * 6 se plie en 12, puis 12 se propage dans la
+    %% ligne suivante qui se plie a son tour : 12 + 3 -> 15.
+    c <- 2 * 6;
+    d <- c + 3;
+
+    %% --- SIMPLIFICATION ALGEBRIQUE ---
+    %% e * 1 doit devenir une simple affectation (= e).
+    e <- 9;
+    resultat <- e * 1;
+
+    %% --- REDUCTION DE FORCE ---
+    %% e * 2 doit devenir e + e (addition moins couteuse).
+    resultat <- e * 2;
+
+    %% --- SOUS-EXPRESSION COMMUNE (CSE) ---
+    %% (a + b) est calcule deux fois sans que a ou b changent
+    %% entre les deux : le second calcul doit etre supprime
+    %% et reutiliser le resultat du premier.
+    resultat <- a + b;
+    resultat <- a + b;
+
+    %% --- Sortie ---
+    out("Resultat : ", resultat);
+}
+EndProject ;

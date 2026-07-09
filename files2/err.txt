@@ -1,0 +1,13 @@
+AVERTISSEMENT, ligne 39, colonne 22, 'i' : Variable 'i' utilisee avant initialisation
+AVERTISSEMENT, ligne 39, colonne 35, 'i' : Variable 'i' utilisee avant initialisation
+AVERTISSEMENT, ligne 39, colonne 40, 'i' : Variable 'i' utilisee avant initialisation
+AVERTISSEMENT, ligne 41, colonne 21, 'i' : Variable 'i' utilisee avant initialisation
+AVERTISSEMENT, ligne 41, colonne 39, 'i' : Variable 'i' utilisee avant initialisation
+AVERTISSEMENT, ligne 43, colonne 28, 'i' : Variable 'i' utilisee avant initialisation
+AVERTISSEMENT, ligne 43, colonne 41, 'i' : Variable 'i' utilisee avant initialisation
+AVERTISSEMENT, ligne 45, colonne 28, 'i' : Variable 'i' utilisee avant initialisation
+AVERTISSEMENT, ligne 45, colonne 41, 'i' : Variable 'i' utilisee avant initialisation
+AVERTISSEMENT, ligne 69, colonne 20, 'j' : Variable 'j' utilisee avant initialisation
+AVERTISSEMENT, ligne 69, colonne 36, 'j' : Variable 'j' utilisee avant initialisation
+AVERTISSEMENT, ligne 69, colonne 52, 'j' : Variable 'j' utilisee avant initialisation
+AVERTISSEMENT, ligne 70, colonne 41, 'j' : Variable 'j' utilisee avant initialisation

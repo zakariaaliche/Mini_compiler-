@@ -1,0 +1,15 @@
+%% Test compteur de boucle : doit afficher Iteration 1 puis 2..5
+BeginProject test_iter;
+
+Setup :
+    define compteur : integer = 0;
+
+Run :
+{
+    loop while (compteur < 5)
+    {
+        compteur <- compteur + 1;
+        out("Iteration : ", compteur);
+    } endloop;
+}
+EndProject ;
